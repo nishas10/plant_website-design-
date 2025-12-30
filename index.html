@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;           
+        }
+        .home {
+            background-image: url("home_image.png");
+            height: 720px; 
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover; 
+            text-align: center;
+        }
+        .home h1{
+            padding-top: 120px;
+            font-size: 65px;
+            color: white;
+        }
+        .home p{
+            font-size: 20px;
+            color: white;
+        }
+        .home-btn{
+            margin: 25px auto 0;
+
+        }
+        .home-btn a{
+            width: 200px;
+            text-decoration: none;
+            display: inline-block;
+            margin: 0 10px;
+            padding: 12px 0;
+            color: #fff;
+            border: .5px solid #fff;
+            position: relative;
+            
+        }
+        .home-btn1{
+            background-color: #2d5f3f;
+        }
+        .logo{
+            width: 100px;
+            position: absolute;
+            top: 4%;
+            left: 5%;
+        }
+        nav{
+            display: flex;
+            padding: 4px 8px;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .nav-links{
+            flex: 1;
+            text-align: right;
+        }
+        .nav-links ul li{
+            list-style: none;
+            display: inline-block;
+            padding: 40px 40px ;
+            position: relative;
+        }
+        .nav-links ul li a{
+            color: #fff;
+            text-decoration: none;
+            font-size: 13px;
+        }
+        .nav-btn{
+            text-align: center;
+            width: 120px;
+            text-decoration: none;
+            display: inline-block;
+            margin: 0 10px;
+            padding: 12px 0;
+            color: #fff;
+            border: .5px solid #fff;
+            position: relative;
+        }
+        .nav-hover:hover{
+            border-bottom: 2px solid #fff;
+        }
+        .second {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 60px 20px;
+            height: 730px; 
+        }
+        .second-head {
+            margin-top: 50px;
+            margin-bottom: 50px;
+            display: flex;
+            text-align: justify;
+            gap: 40px;
+ 
+        }
+        
+        .second-head h1 {
+            flex: 1;
+            font-size: 40px;
+            color: #2d5f3f;
+            margin-bottom: 20px;
+        }
+        
+        .second-head p {
+            flex: 1;
+            font-size: 18px;
+            color: #555;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+         .second-box{
+ 
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+        
+        .plant-box {
+            margin-top: 50px;
+            border-radius: 12px;
+            overflow: hidden;
+            width: 100%;
+            max-width: 350px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+            
+        }
+        
+        .green-box {
+            background-color: #367a4f;
+            color: white;
+        }
+        
+        .white-box {
+            background-color: white;
+            color: #333;
+        }
+        
+        .box-icon {
+            height: 90px;
+            display: flex;
+            align-items: start;
+            justify-content: start;
+            padding: 60px;
+        }
+        
+        .box-icon img {
+            max-height: 60px;
+            width: auto;
+        }
+        
+        .box-content {
+            padding: 25px;
+        }
+        
+        .box-content h2 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+        
+        .box-content p {
+            font-size: 1rem;
+            line-height: 1.6;
+        }
+
+    </style>
+</head>
+<body>
+    <section class="home" id="home">
+        <img src="Web_Logo.png" class="logo">
+            <nav>
+                    <div class="nav-links">
+                    <ul>
+                        <li><a href="#home" class="nav-hover">HOME</a></li>
+                        <li><a href="#about" class="nav-hover">ABOUT US</a></li>
+                        <li><a href="#planters" class="nav-hover">PLANTERS</a></li>
+                        <li><a href="#contact" class="nav-hover">CONTACT</a></li>
+                        <li><a href="#callus" class="nav-btn">CALL US</a></li>
+
+                        
+                    </ul>
+                    </div>
+            </nav>
+
+        <h1>Nature's Beauty Delivered to You</h1><br>
+        <p>Nature's beauty is just a click away with our online flower and plant shop. We offer a</p>
+        <p> wide variety of flowers that will bring a touch of nature to your home!</p>
+        <div class="home-btn">
+                    
+            <a href="#" class="home-btn1">Book now</a>
+            <a href="#"> ⏯ Watch video</a>
+        </div>
+
+    </section>
+    <section class="second" id="second">
+        <div class="second-head">
+            <h1>We Help Choose The Most Suitable Plants For You</h1>
+            <p>Our selection includes a wide variety of flowers, from classic roses to exotic orchids, as well as a variety of lush indoor and outdoor plants. We also offer unique floral arrangements that are perfect for any occasion, whether you're looking to brighten up your home or send a thoughtful gift.</p>
+        </div>
+        <div class="second-box">
+            <div class="plant-box white-box">
+                <div class="box-icon">
+                    <img src="Type_1.png">
+                </div>
+                <div class="box-content">
+                    <h2>Indoor Plants</h2>
+                    <p>Bring a touch of greenery to your living spaces with our collection of indoor plants, perfect for purifying the air and adding a natural touch to your home.</p>
+                </div>
+            </div>
+            
+
+            <div class="plant-box green-box">
+                <div class="box-icon">
+                    <img src="Type_2.png">
+                </div>
+                <div class="box-content">
+                    <h2>Outdoor Plants</h2>
+                    <p>Bring the beauty of nature to your outdoor spaces with our wide selection of outdoor plants.</p>
+                </div>
+            </div>
+            
+
+            <div class="plant-box white-box">
+                <div class="box-icon">
+                    <img src="Type_3.png">
+                </div>
+                <div class="box-content">
+                    <h2>Plants Pots</h2>
+                    <p>Add a touch of style to your indoor or outdoor spaces with our collection of pots plants, available in a variety of sizes and designs to fit any decor.</p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+</body>
+</html>
